@@ -1,0 +1,3 @@
+import { PageShell } from "@/components/page-shell";
+export const metadata = { title: "Contact" };
+export default function ContactPage() { return <PageShell title="Let’s connect." intro="关于 AI、软件产品、机器人研究，或者一次真诚的交流。"><div className="contact-list"><a href="mailto:2784735471@qq.com"><span>Email</span><strong>2784735471@qq.com</strong></a><a href="https://github.com/lei123456-gif" target="_blank" rel="noreferrer"><span>GitHub</span><strong>@lei123456-gif</strong></a><div><span>QQ · 次要联系方式</span><strong>2784735471</strong></div><div><span>Location</span><strong>Hefei, Anhui</strong></div></div></PageShell>; }

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-24T00:00:00+08:00",
+  "title": "Design System: Shihan Lei — Soft Lab Notebook",
+  "extensions": {
+    "colorMeta": {
+      "milk-paper": { "role": "neutral", "displayName": "Milk Paper", "canonical": "#fbf8f4" },
+      "milk-paper-deep": { "role": "neutral", "displayName": "Milk Paper Deep", "canonical": "#f1ece7" },
+      "ink-plum": { "role": "primary", "displayName": "Ink Plum", "canonical": "#383241" },
+      "muted-plum": { "role": "neutral", "displayName": "Muted Plum", "canonical": "#6f6876" },
+      "orbit-lavender": { "role": "primary", "displayName": "Orbit Lavender", "canonical": "#a997d9" },
+      "lavender-wash": { "role": "secondary", "displayName": "Lavender Wash", "canonical": "#ded6f3" },
+      "powder-pink": { "role": "tertiary", "displayName": "Powder Pink", "canonical": "#f3cad5" },
+      "clear-blue": { "role": "secondary", "displayName": "Clear Blue", "canonical": "#afcdeb" },
+      "soft-sage": { "role": "tertiary", "displayName": "Soft Sage", "canonical": "#b9cbb9" },
+      "warm-white": { "role": "neutral", "displayName": "Warm White", "canonical": "#fffefd" },
+      "notebook-line": { "role": "neutral", "displayName": "Notebook Line", "canonical": "rgba(56, 50, 65, 0.16)" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Archive Display", "purpose": "Hero name and subpage introductions only." },
+      "headline": { "displayName": "Editorial Headline", "purpose": "Section-scale English statements." },
+      "title": { "displayName": "Story Title", "purpose": "Project and prose-block headings." },
+      "body": { "displayName": "Chinese Reading Voice", "purpose": "Chinese-first narrative and evidence copy." },
+      "label": { "displayName": "Notebook Label", "purpose": "Navigation, status, dates, and compact metadata." }
+    },
+    "shadows": [
+      { "name": "ambient-surface", "value": "0 18px 44px rgba(75, 60, 94, 0.1)", "purpose": "Broad low-opacity lift for feature surfaces." },
+      { "name": "button-lift", "value": "0 10px 22px rgba(56, 50, 65, 0.18)", "purpose": "Confident but soft lift beneath the primary action." },
+      { "name": "device-elevation", "value": "0 28px 60px rgba(0, 0, 0, 0.48)", "purpose": "Strong physical depth for overlapping phone mockups on the dark gallery." },
+      { "name": "portrait-drop", "value": "drop-shadow(0 28px 26px rgba(74, 60, 92, 0.12))", "purpose": "Separates the illustrated portrait from orbit lines and paper." }
+    ],
+    "motion": [
+      { "name": "control-transition", "value": "200ms ease", "purpose": "Hover color, lift, shadow, and menu-line transitions." },
+      { "name": "orbit-pulse", "value": "3s ease-in-out infinite", "purpose": "Slow breathing pulse on sparse orbit nodes." },
+      { "name": "reduced-motion", "value": "0.01ms; 1 iteration", "purpose": "Collapses animation and transitions when reduced motion is requested." }
+    ],
+    "breakpoints": [
+      { "name": "stack", "value": "900px" },
+      { "name": "mobile", "value": "620px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main ink-plum action used against light notebook surfaces.",
+      "html": "<a class=\"ds-button-primary\" href=\"#\">探索我的作品</a>",
+      "css": ".ds-button-primary { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border-radius:14px; background:#383241; color:#fffefd; box-shadow:0 10px 22px rgba(56,50,65,.18); font:700 .92rem/1.2 Manrope,sans-serif; text-decoration:none; transition:transform .2s ease,box-shadow .2s ease,background .2s ease; } .ds-button-primary:hover { transform:translateY(-2px); } .ds-button-primary:focus-visible { outline:3px solid #a997d9; outline-offset:4px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "description": "A secondary action with a quiet notebook rule and directional cue.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">查看研究记录 <span>→</span></a>",
+      "css": ".ds-text-link { color:#383241; font:750 1rem/1.4 Manrope,sans-serif; text-decoration:none; border-bottom:1px solid rgba(56,50,65,.16); padding-bottom:4px; transition:color .2s ease; } .ds-text-link span { margin-left:5px; } .ds-text-link:hover { color:#745eb4; } .ds-text-link:focus-visible { outline:3px solid #a997d9; outline-offset:4px; border-radius:6px; }"
+    },
+    {
+      "name": "Pastel Story Card",
+      "kind": "card",
+      "refersTo": "card-pastel",
+      "description": "A generous semantic field for one coherent research, project, notes, or contact story.",
+      "html": "<article class=\"ds-pastel-card\"><span>Research in progress</span><h3>Functional Degradation Robotic Hand Dataset</h3><p>当前工作保持清晰、诚实、可继续补充。</p></article>",
+      "css": ".ds-pastel-card { max-width:520px; padding:38px; border-radius:16px; background:#afcdeb; color:#383241; font-family:'Noto Sans SC',sans-serif; } .ds-pastel-card span { font:750 .7rem/1.2 Manrope,sans-serif; text-transform:uppercase; letter-spacing:.1em; } .ds-pastel-card h3 { margin:16px 0 10px; font:750 2rem/1.1 Manrope,sans-serif; letter-spacing:-.03em; } .ds-pastel-card p { margin:0; color:#4c5864; line-height:1.65; } .ds-pastel-card:focus-within { outline:3px solid #a997d9; outline-offset:4px; }"
+    },
+    {
+      "name": "Soft Tag",
+      "kind": "chip",
+      "refersTo": "tag-soft",
+      "description": "Compact metadata placed on a pastel field without adding another strong color.",
+      "html": "<span class=\"ds-soft-tag\">Live product</span>",
+      "css": ".ds-soft-tag { display:inline-block; padding:6px 10px; border-radius:9px; background:rgba(255,255,255,.55); color:#383241; font:700 .7rem/1 Manrope,sans-serif; }"
+    },
+    {
+      "name": "Orbit Brand Mark",
+      "kind": "custom",
+      "description": "The small orbital signature that connects product, code, AI, and research.",
+      "html": "<span class=\"ds-orbit-mark\" aria-hidden=\"true\"><i></i></span>",
+      "css": ".ds-orbit-mark { position:relative; display:inline-block; width:28px; height:18px; border:1.5px solid #383241; border-radius:50%; transform:rotate(-18deg); } .ds-orbit-mark i { position:absolute; width:6px; height:6px; border-radius:50%; background:#a997d9; right:-2px; top:2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Soft Lab Notebook / 柔和实验手记",
+    "overview": "A growing AI builder’s notebook rather than a conventional résumé grid. Milk-paper grounds, ink-plum type, pastel research surfaces, hand-drawn orbit geometry, and an original coding portrait keep the archive personal and exploratory, while an editorial hierarchy makes real evidence credible.",
+    "keyCharacteristics": [
+      "Warm paper and semantically assigned pastel fields",
+      "Oversized Manrope statements with readable Noto Sans SC prose",
+      "Orbit geometry and restrained handwritten annotations",
+      "Dark high-contrast treatment reserved for shipped product evidence",
+      "Responsive editorial grids that stack cleanly on mobile"
+    ],
+    "rules": [
+      { "name": "The Pastel Field Rule", "body": "Assign one pastel field to a semantic content family and keep the foreground mostly ink-plum.", "section": "colors" },
+      { "name": "The Two-Voice Rule", "body": "Manrope frames and labels the archive; Noto Sans SC explains it.", "section": "typography" },
+      { "name": "The Ambient Lift Rule", "body": "Use shadows for paper, illustration, or device depth without creating floating dashboard-card chrome.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do make verified work and honest progress states the visual anchors.",
+      "Do use thin rules and negative space as primary grouping tools.",
+      "Do preserve keyboard focus, reduced motion, and mobile stacking."
+    ],
+    "donts": [
+      "Don't convert the archive into a résumé grid, corporate dashboard, or academic-paper template.",
+      "Don't invent evidence or use decoration to disguise missing evidence.",
+      "Don't mix every pastel or overuse orbit and handwritten accents."
+    ]
+  }
+}

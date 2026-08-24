@@ -1,0 +1,3 @@
+import { PageShell } from "@/components/page-shell";
+export const metadata = { title: "Research" };
+export default function ResearchPage() { return <PageShell title="Research in progress" intro="从 2026 年 5 月开始，在导师指导下探索功能退化灵巧手抓取数据集。"><section className="research-record"><h2>Functional Degradation Robotic Hand Dataset</h2><p>我独立完成整体技术框架、代码实现、Isaac Gym 仿真运行，并在当前阶段跑通数据集构建流程。导师提供研究方向和阶段性建议。</p><div className="case-facts"><span>Isaac Gym</span><span>Dataset pipeline running</span><span>Research ongoing</span></div><p className="honesty-note">具体灵巧手模型、数据规模、格式和评估结果尚未确认，将随研究进展补充。</p></section></PageShell>; }
